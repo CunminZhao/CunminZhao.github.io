@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <!-- Author and responsive settings -->
+  <meta name="author" content="Cunmin Zhao">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Browser tab icon -->
+  <link rel="shortcut icon" href="./supplementary_files/doglogo.jpg">
+
+  <!-- Search engine description and keywords -->
+  <meta name="description" content="Cunmin Zhao, Research Assistant at Hong Kong Baptist University. Personal homepage.">
+  <meta name="keywords" content="Cunmin,Cunmin Zhao,Homepage,HKBU">
+
+  <!-- Page title -->
+  <title>Cunmin Zhao</title>
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="./supplementary_files/main.css">
+
+  <!-- Print/PDF styles -->
+  <style media="print">
+    @page { margin: 12mm 10mm; }
+    * { font-family: "Times New Roman", "SimSun", "Songti SC", serif !important; }
+    header { display: none !important; }
+    div.body { margin-top: 0 !important; }
+    div.anchor { border-top: 0 !important; margin-top: 0 !important; }
+    div.content, div.text.front { display: block !important; }
+    div.outercontainer, div.container { display: block !important; }
+    div.heading { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto; column-gap: 18px; align-items: start; }
+    div.heading > div.img { grid-column: 1; grid-row: 1; margin: 0 !important; padding: 0 !important; max-width: none !important; width: auto !important; }
+    div.heading > div.img img { display: block; width: 150px !important; max-width: 150px !important; height: auto; }
+    div.heading > div.info { grid-column: 2; grid-row: 1; margin: 0 !important; padding: 0 !important; }
+    div.heading > div.topic { grid-column: 3; grid-row: 1; margin: 0 !important; padding: 0 !important; }
+    div.heading > div.topic .title { margin-bottom: 2px; white-space: nowrap; }
+    div.heading > div.topic ul { float: none !important; width: auto !important; margin: 0 !important; padding: 0 0 0 16px !important; }
+    div.heading > div.topic li { line-height: 1.45; }
+    div.heading > div.info p, div.heading > div.topic p { margin: 0.15em 0; }
+    div.heading > div.text:not(.info):not(.topic) { grid-column: 1 / -1; grid-row: 2; margin-top: 10px !important; padding: 0 !important; }
+    div.publication { display: inline-block; width: 100%; vertical-align: top; break-inside: avoid; page-break-inside: avoid; }
+    div.publication div.img, div.publication img { break-inside: avoid; page-break-inside: avoid; }
+    #publications, #projects { break-before: page; page-break-before: always; }
+    h3 { break-after: avoid; page-break-after: avoid; }
+    p, li { orphans: 3; widows: 3; }
+  </style>
+
+  <!-- Smooth scrolling -->
+  <script src="./supplementary_files/scroll.js.download"></script>
+</head>
+
+<body>
+  <div class="outercontainer">
+
+    <header>
+      <div class="container header">
+        <div class="ftheader text">
+          <a href="#home">Cunmin Zhao</a>
+        </div>
+        <div class="ftsubheader text publication">
+          <a href="#projects">Projects</a>
+        </div>
+        <div class="ftsubheader text publication">
+          <a href="#publications">Publications</a>
+        </div>
+        <div class="ftsubheader text teaching">
+          <a href="#Experience">Experience</a>
+        </div>
+        <div class="ftsubheader text">
+          <a href="#home">Home</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="container body">
+
+      <!-- Home: photo, basic info, research interests, bio -->
+      <div class="content heading anchor" id="home">
+
+        <div class="img">
+          <img class="img_responsive" src="./supplementary_files/ZCM2.jpg" alt="Profile photo">
+        </div>
+
+        <div class="text info">
+          <h1>Cunmin Zhao</h1>
+          <p></p>
+          <div>Research Assistant</div>
+          <div>Hong Kong Baptist University</div>
+          <div>BSc (Hons) in <a href="https://biol.hkbu.edu.hk/">Biotechnology</a></div>
+          <div>Minor in Computer Science</div>
+          <div>Second-Class First Division Honors Graduate</div>
+          <div>Email:&nbsp;zhaocunmin [at] gmail (dot) com</div>
+          <p>
+            <span><a href="https://openreview.net/profile?id=%7ECunmin_Zhao1">OpenReview</a></span> /
+            <span><a href="https://github.com/CunminZhao">Github</a></span>
+          </p>
+          <p></p>
+        </div>
+
+        <div class="text topic">
+          <p></p>
+          <div class="title">Research: AI for Science</div>
+          <ul>
+            <li>Spatiotemporal microscopy imaging</li>
+            <li>Quantitative cell morphometry</li>
+            <li>Computational imaging</li>
+          </ul>
+          <p></p>
+        </div>
+
+        <div class="text">
+          <p>
+            Cunmin Zhao joined <a href="https://staffweb.hkbu.edu.hk/zyzhao/index.html">Prof. Zhongying Zhao's lab</a> in the Department of Biology at Hong Kong Baptist University in 2021, during his second undergraduate year. He has five years of experience in developmental biology research using <i>C. elegans</i>. His early work was mostly wet-lab: single-worm PCR, molecular cloning, and live embryo microscopy, along with bioinformatics skills such as genome assembly (<a href="#fyp">Final Year Project</a>). Since 2022, he has focused on computer vision and deep learning for spatiotemporal microscopy of development — quantifying, tracking, and interpreting cell morphology from live fluorescence images.
+          </p>
+
+          <p>
+            Technically, he works on deep-learning-based analysis of biological images, including embryo cell segmentation and tracking, fluorescence denoising, spatiotemporal super-resolution, and cell morphology decomposition. He is proficient in Python and PyTorch, and familiar with CNNs, Transformers, and implicit neural representations.
+          </p>
+
+          <p>
+            Under the long-term guidance of <a href="https://guoyeguan.org/">Dr. Guoye Guan</a> (Harvard Medical School) and <a href="https://scholar.google.com/citations?user=atCgiosAAAAJ&amp;hl=en">Dr. Zelin Li</a> (<a href="https://www.ee.cityu.edu.hk/~hpyan/">Prof. Hong Yan's group</a>, City University of Hong Kong), he has carried out the following work in <i>C. elegans</i>. To overcome blurry cell boundaries in live imaging, EmbSAM combines cell boundary localization with the Segment Anything Model (SAM) for accurate 3D segmentation of embryo cell shapes in ultrafast microscopy data (<a href="#pub-embsam"><i>Communications Biology</i>, 2025</a>). Weak and uneven fluorescence signals, which cause lineage-tracing errors, are handled by DELICATE, which enhances the signal and improves large-scale automated lineage tracing with StarryNite (<a href="#pub-delicate"><i>Bioinformatics</i>, 2024</a>). Noise and photobleaching degrade 4D fluorescence imaging; PhoST-Field suppresses both with 4D spatiotemporal denoising, recovering fluorescence signals at low signal-to-noise ratios (<a href="#pub-phostfield"><i>AAAI</i>, 2027</a>). Sparse sampling along time and Z in ultrafast microscopy is addressed by NeurScopy, which reconstructs a continuous 4D spatiotemporal field from sparse observations, enabling super-resolution at arbitrary scales (<a href="#pub-neurscopy">in submission</a>). At the morphology level, DevGPT represents single-cell morphodynamics as a language sequence, predicting cell fate and division timing directly from live images (<a href="#pub-devgpt">in submission</a>). These works define his two core directions: deep-learning-based spatiotemporal microscopy for developmental biology, and quantitative cell morphometry. His long-term goal is to use AI to decode the mathematical principles of life.
+          </p>
+
+          <p>
+            He has also contributed to collaborative work published at CVPR 2025 (Highlight), <i>Nature Communications</i>, and <i>Science of The Total Environment</i>. He has served as a reviewer for ICML 2026 (Silver Reviewer), NeurIPS 2026, and AAAI 2027.
+          </p>
+
+        </div>
+      </div>
+
+      <!-- Experience -->
+      <div class="content teaching anchor" id="Experience">
+        <div class="text front">
+          <h3>Experience</h3>
+          <ul>
+            <li>2021.3–2025.5 — Research Assistant &amp; Student Assistant, Prof. Zhongying Zhao's Lab, Hong Kong Baptist University</li>
+            <li>2023.5–2023.7 — Summer Research, Tsinghua University</li>
+            <li>2019.9–2023.5 — BSc, Hong Kong Baptist University (Major: Biotechnology; Minor: Computer Science)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Publications -->
+      <div class="content anchor" id="publications">
+        <div class="text front">
+          <h3>Core Research Projects</h3>
+
+          <div id="pubs">
+
+            <div class="publication anchor" id="pub-embsam">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/embsam.jpg">
+              </div>
+              <div class="text">
+                <div class="title">EmbSAM: Cell boundary localization and Segment Anything Model for 3D fast-growing embryos</div>
+                <div class="authors">
+                  <span class="author">Guoye Guan&dagger;*</span>,
+                  <span class="author rw">Cunmin Zhao (co-first author)&dagger;</span>,
+                  <span class="author">Zelin Li&dagger;</span>,
+                  <span class="author">Pei Zhang</span>,
+                  <span class="author">Yixuan Chen</span>,
+                  <span class="author">Pohao Ye</span>,
+                  <span class="author">Ming-Kin Wong</span>,
+                  <span class="author">Lu-Yan Chan</span>,
+                  <span class="author">Hong Yan</span>,
+                  <span class="author">Chao Tang</span>,
+                  <span class="author">Zhongying Zhao*</span>
+                </div>
+                <div class="abstract">
+                  <span style="font-weight:600;">Abstract:</span> Cellular shape dynamics are critical for understanding cell fate determination and organogenesis during development. However, fluorescence live-cell images of cell membranes frequently suffer from a low signal-to-noise ratio, especially during long-duration imaging with high spatiotemporal resolutions. The low ratio is caused by a tradeoff between embryo viability and phototoxicity and photobleaching of fluorescent markers, which hinders effective cell shape reconstruction, particularly in rapidly developing embryos. Here, we devise an integrative computational framework, EmbSAM, that incorporates a deep-learning-based cell boundary localization algorithm and the Segment Anything Model. EmbSAM enables accurate segmentation of three-dimensional cell membrane images for roundworm Caenorhabditis elegans embryos imaged with exceptional temporal resolution, i.e., every 10 seconds per stack. The resolved cell shapes prior to gastrulation quantitatively characterize a series of cell-division-coupled morphodynamics associated with cell position, cell division phase duration, cell division axis reorientation, cell identity, lineage, fate, among others, which can be accessed locally and online.
+                </div>
+                <div>
+                  <span class="venue">Published in Communications Biology</span>/
+                  <span class="tag"><a href="https://www.nature.com/articles/s42003-025-09220-3">Paper</a></span>/
+                  <span class="tag"><a href="https://github.com/CunminZhao/EmbSAM">Github</a></span>/
+                  <span class="tag"><a href="https://figshare.com/articles/dataset/Public_Raw_Data/29064530">figshare</a></span>
+                </div>
+                <div>
+                  <span class="tag">Supervised by <span style="font-weight:600;">Dr. Guoye Guan</span> and <span style="font-weight:600;">Prof. Zhongying Zhao</span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication anchor" id="pub-phostfield">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/phost.jpg">
+              </div>
+              <div class="text">
+                <div class="title">PhoST-Field: Self-Supervised Continuous 4D Fluorescence Denoising under Nonstationary Photon Statistics</div>
+                <div class="authors">
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">Zelin Li*</span>
+                </div>
+                <div class="abstract">
+                  <span style="font-weight:600;">Abstract:</span> Sequentially scanned, photon-limited 3D+t fluorescence microscopy combines asynchronous slice acquisition, nonstationary Poisson&ndash;Gaussian noise, cumulative photobleaching, and scan-correlated noise. We propose PhoST-Field, a self-supervised continuous 4D fluorescence restoration method that represents each voxel using its physical coordinates and actual slice acquisition time. An explicit observation model accounts for depth attenuation, dose-driven photobleaching, PSF convolution, exposure, and background, and fits digital measurements with a calibrated nonstationary Poisson-Gaussian likelihood. Correlation-protected 4D block cross-fitting isolates every target block and its correlated neighborhood from the model used for prediction. Low-capacity auxiliary fields and event protection prevent bleaching, attenuation, and background components from absorbing genuine dynamics. PhoST-Field exceeds SINF by 1.74 dB PSNR on fixed data with a high-SNR 3D+t reference and by 0.67 dB on FMD. In downstream live-cell imaging tasks, it achieves a segmentation F1 of 0.838 and reduces 3D tracking error by 17.4%, demonstrating improved restoration, calibration, and downstream dynamic fidelity.
+                </div>
+                <div>
+                  <span class="venue">Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)</span>/
+                  <span class="tag"><a href="https://arxiv.org/abs/2612.10805">Paper</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication anchor" id="pub-devgpt">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/devgpt.jpg">
+              </div>
+              <div class="text">
+                <div class="title">DevGPT: A morphodynamic language model for delineating cellular developmental behaviors from images</div>
+                <div class="authors">
+                  <span class="author rw">Cunmin Zhao&dagger;</span>,
+                  <span class="author">Zelin Li&dagger;</span>,
+                  <span class="author">Hong Yan</span>,
+                  <span class="author">Guoye Guan*</span>
+                </div>
+                <div class="abstract">
+                  <span style="font-weight:600;">Abstract:</span> Development is a fundamental process that a single cell divides into an organism with multiple fates, with complex spatial organization. Identifying and interpreting how individual cells change their properties is not only a central question in developmental biology but is also highly relevant to disease, in which pathological cells may acquire abnormal phenotypic features. Here, we introduce DevGPT, a morphodynamic language model that uses time-lapse images of cell morphology to predict cellular properties within developing embryos. Leveraging public datasets of Caenorhabditis elegans embryogenesis, we demonstrate that DevGPT can learn morphodynamic features associated with distinct tissues/organs and predict cellular developmental properties with high accuracy, exemplified by cell fate and division. Ablation experiments further reveal that the model integrates multiple biologically meaningful features, including cell shape, movement, and size. DevGPT provides a general framework for systematically learning from image-based cell morphology datasets, identifying discriminative phenotypic features and previously hidden cellular heterogeneity, and highlighting the power of artificial intelligence to infer cellular properties directly from dynamic morphological information and to uncover phenotypic signatures that may otherwise remain difficult to identify.
+                </div>
+                <div>
+                  <span class="venue">In submission</span>/
+                  <span class="tag">Paper</span>/
+                  <span class="tag"><a href="https://github.com/CunminZhao/DevGPT">Github</a></span>/
+                  <span class="tag"><a href="https://figshare.com/articles/dataset/Data_for_DevGPT/34045845">figshare</a></span>
+                </div>
+                <div>
+                  <span class="tag">Supervised by <span style="font-weight:600;">Dr. Guoye Guan</span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication anchor" id="pub-neurscopy">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/neurscopy.jpg">
+              </div>
+              <div class="text">
+                <div class="title">Neural Spatiotemporal Representation for Boosting 4D Microscopy Imaging Resolution</div>
+                <div class="authors">
+                  <span class="author rw">Cunmin Zhao&dagger;</span>,
+                  <span class="author">Zelin Li&dagger;</span>,
+                  <span class="author">Chenwei Wang*</span>,
+                  <span class="author">Jianfeng Cao</span>,
+                  <span class="author">Dongying Xie</span>,
+                  <span class="author">Zhongying Zhao</span>,
+                  <span class="author">Hong Yan</span>,
+                  <span class="author">Renjie Wan</span>
+                </div>
+                <div class="abstract">
+                  <span style="font-weight:600;">Abstract:</span> Four-dimensional (4D) microscopy is essential for quantitative analysis of dynamic biological processes. In practice, however, hardware limits and specimen viability force sparse sampling along the axial (Z) and temporal (T) dimensions, while lateral (XY) sampling remains dense. This leads to severe spatiotemporal anisotropy, and existing methods often produce over-smoothed or biologically implausible reconstructions. More importantly, even small temporal misalignments can cause large phase shifts in downstream biological analyses. To address these issues, we propose NeurScopy, a physics-informed framework that models the 4D microscopy imaging process as a learnable forward model and reformulates super-resolution as continuous spatiotemporal field reconstruction from sparse observations. The key idea is to use dense XY structures as physical anchors, while an implicit neural field infers the missing information along the sparse Z and T dimensions. With a neural Gaussian integrator, the model adaptively handles imaging degradation and sampling gaps, enabling arbitrary upsampling in both axial and temporal dimensions. Evaluated on A549 filopodial migration and C. elegans cytokinesis under 6&times; temporal downsampling, NeurScopy outperforms state-of-the-art baselines by 1.45 to 1.68 dB in PSNR, reduces biophysical consistency errors to roughly one-third to one-half, and empirically validates the theoretical sampling lower bound R<sub>min</sub> = k+2.
+                </div>
+                <div>
+                  <span class="venue">In submission</span>/
+                  <span class="tag">Paper</span>/
+                  <span class="tag"><a href="https://github.com/CunminZhao/NeurScopy">Github</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication anchor" id="pub-delicate">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/nuc.png">
+              </div>
+              <div class="text">
+                <div class="title">Deep Learning-based Enhancement of Fluorescence Labeling for Accurate Cell Lineage Tracing During Embryogenesis</div>
+                <div class="authors">
+                  <span class="author">Zelin Li&dagger;</span>,
+                  <span class="author">Dongying Xie&dagger;</span>,
+                  <span class="author">Yiming Ma&dagger;</span>,
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">Sicheng You</span>,
+                  <span class="author">Hong Yan</span>,
+                  <span class="author">Zhongying Zhao*</span>
+                </div>
+                <div class="abstract">
+                  <span style="font-weight:600;">Abstract:</span> Automated cell lineage tracing is essential for studying cell fate differentiation, morphogenesis and organogenesis in C. elegans development, yet its accuracy drops exponentially at late embryonic stages due to dense cell distribution, low signal-to-noise ratio (SNR) and uneven fluorescence intensity. We developed DELICATE, which boosts local SNR and evens out nuclear fluorescence intensity across cells, dramatically improving automated lineage tracing accuracy beyond the 350-cell stage. It substantially reduces StarryNite segmentation errors and the manual correction time up to the 550-cell stage, enabling accurate large-scale lineage tracing with a user-friendly software interface.
+                </div>
+                <div>
+                  <span class="venue">Published in Bioinformatics</span>/
+                  <span class="tag"><a href="https://academic.oup.com/bioinformatics/article/40/11/btae626/7825360?login=false">Paper</a></span>/
+                  <span class="tag"><a href="https://github.com/plcx/NucApp-develop">Github</a></span>
+                </div>
+                <div>
+                  <span class="tag">Supervised by <span style="font-weight:600;">Prof. Zhongying Zhao</span></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <h3>Collaborative Research Projects</h3>
+
+          <div>
+
+            <div class="publication">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/vt.png">
+              </div>
+              <div class="text">
+                <div class="title">Volume Tells: Dual Cycle-Consistent Diffusion for 3D Fluorescence Microscopy De-noising and Super-Resolution</div>
+                <div class="authors">
+                  <span class="author">Zelin Li&dagger;</span>,
+                  <span class="author">Chenwei Wang&dagger;</span>,
+                  <span class="author">Zhaoke Huang*</span>,
+                  <span class="author">Yiming Ma</span>,
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">Zhongying Zhao</span>,
+                  <span class="author">Hong Yan</span>
+                </div>
+                <div>
+                  <span class="venue">CVPR 2025 (Highlight)</span>/
+                  <span class="tag"><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Li_Volume_Tells_Dual_Cycle-Consistent_Diffusion_for_3D_Fluorescence_Microscopy_De-noising_CVPR_2025_paper.pdf">Paper</a></span>/
+                  <span class="tag">Github</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/env.jpg">
+              </div>
+              <div class="text">
+                <div class="title">Evaluation of nanoplastics toxicity in soil nematode Caenorhabditis elegans by iTRAQ-based quantitative proteomics</div>
+                <div class="authors">
+                  <span class="author">Gefei Huang</span>,
+                  <span class="author">Yiming Ma</span>,
+                  <span class="author">Dongying Xie</span>,
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">Lin Zhu</span>,
+                  <span class="author">Guangshan Xie</span>,
+                  <span class="author">Pengfei Wu</span>,
+                  <span class="author">Wei Wang</span>,
+                  <span class="author">Zhongying Zhao</span>,
+                  <span class="author">Zongwei Cai*</span>
+                </div>
+                <div>
+                  <span class="venue">Science of The Total Environment</span>/
+                  <span class="tag"><a href="https://www.sciencedirect.com/science/article/abs/pii/S004896972207749X">Paper</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/nc.jpg">
+              </div>
+              <div class="text">
+                <div class="title">Systematic Characterization of Caenorhabditis Embryogenesis Reveals Evolution of Developmental Variability Across Species</div>
+                <div class="authors">
+                  <span class="author">Dongying Xie</span>,
+                  <span class="author">Yiming Ma</span>,
+                  <span class="author">Zelin Li</span>,
+                  <span class="author">Guoye Guan</span>,
+                  <span class="author">Ming-Kin Wong</span>,
+                  <span class="author">Pohao Ye</span>,
+                  <span class="author">Junhui Zeng</span>,
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">Hong Yan</span>,
+                  <span class="author">Zhongying Zhao</span>
+                </div>
+                <div>
+                  <span class="venue">Nature Communications</span>/
+                  <span class="tag"><a href="https://www.nature.com/articles/s41467-026-80270-9">Paper</a></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Undergraduate projects -->
+      <div class="content anchor" id="projects">
+        <div class="text front">
+          <h3>Undergraduate Projects</h3>
+
+          <div>
+
+            <div class="publication">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/lowlight2.png">
+              </div>
+              <div class="text">
+                <div class="title">A Study on Evaluating Low-light Enhancement Model Performance Based on the LOL and HKBU Datasets</div>
+                <div class="authors">
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">KinTung Lau</span>,
+                  <span class="author">Yulin Liu</span>,
+                  <span class="author">Shu Yang</span>,
+                  <span class="author">Supervisor: Prof. Renjie Wan</span>
+                </div>
+                <div>
+                  <span class="venue">Course research project</span>/
+                  <span class="tag"><a href="https://github.com/cuminzhao/Markdown-Resume-Template/files/12819132/group_2_comp3065_final_project.copy.pdf">Paper</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication" id="fyp">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/fyp2.png">
+              </div>
+              <div class="text">
+                <div class="title">Recompleting the Caenorhabditis briggsae Genome Assembly with Nanopore Long-Read Sequencing</div>
+                <div class="authors">
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">Supervisor: Prof. Zhongying Zhao</span>
+                </div>
+                <div>
+                  <span class="venue">Final Year Project</span>/
+                  <span class="tag"><a href="https://github.com/cuminzhao/Markdown-Resume-Template/files/12819436/FYP_thesis_19251211.pdf">Paper</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="publication">
+              <div class="img">
+                <img class="img_responsive" src="./supplementary_files/thu2.png">
+              </div>
+              <div class="text">
+                <div class="title">Impact of the "Multi-School Zoning" Policy on School-District Housing Prices: A Case Study of Zhongguancun Southeast Community, Beijing</div>
+                <div class="authors">
+                  <span class="author rw">Cunmin Zhao</span>,
+                  <span class="author">Boyu Lin</span>,
+                  <span class="author">Yingxin Yu</span>
+                </div>
+                <div>
+                  <span class="venue">Tsinghua University Summer Research Program</span>/
+                  <span class="tag"><a href="https://github.com/cuminzhao/Markdown-Resume-Template/files/12819625/default.pdf">Paper</a></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>var scroll = new SmoothScroll('a[href*="#"]', {speed: 1000});</script>
+</body>
+</html>
